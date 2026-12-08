@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-amavisd: Amavisd-new email scanner model.
 //!
 //! Real implementation: policies, scans, validation.

@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! sigmaos-amavisd — CLI over the Amavisd entity store.
 //!
 //! Commands per entity (policy (Policy), scan (Scan)):
