@@ -1,6 +1,6 @@
 ---
 name: sigmaos-amavisd-maintenance
-description: Maintain SigmaOS-amavisd (system): Amavisd-new email scanner model.
+description: "Maintain SigmaOS-amavisd (system): Amavisd-new email scanner model."
 ---
 
 # SigmaOS-amavisd Maintenance & Parity Skill
