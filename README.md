@@ -1,6 +1,6 @@
 # SigmaOS-amavisd
 
-GitHub description is a placeholder; component scope remains unclassified.
+Amavisd-new email scanner model.
 
 - **Category:** Security
 - **Engine:** security_tool
