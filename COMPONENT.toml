@@ -7,7 +7,7 @@ description = "Amavisd-new email scanner model."
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-amavisd"]
 depends_on = []
 
 [maturity]
