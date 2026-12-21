@@ -4,7 +4,7 @@ Amavisd-new email scanner model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-amavisd`
 - **Maturity:** Implemented
 - **Language:** rust
 
