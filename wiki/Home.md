@@ -4,7 +4,7 @@ Amavisd-new email scanner model.
 
 ## Overview
 
-`SigmaOS-amavisd` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-amavisd` — Amavisd-new email scanner model. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
